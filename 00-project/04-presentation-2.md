@@ -149,7 +149,6 @@ flowchart LR
 - OCR provides text and source regions from the original image.
 - AI suggests structured fields such as item name, quantity, amount, and discount.
 - Validation checks totals and flags uncertain or missing data.
-- Evaluation compares OCR and OCR plus AI by recognition accuracy, correction effort, and entry time.
 
 ---
 <!--@slide Semester 2 implementation plan-->
@@ -172,7 +171,7 @@ flowchart LR
 ---
 <!--@slide Open risks and next steps-->
 
-## Open risks and next steps
+## Open risks
 <!--@set-scale 65%-->
 | Risk                                                                | Response                                                             |
 | ------------------------------------------------------------------- | -------------------------------------------------------------------- |
@@ -181,5 +180,3 @@ flowchart LR
 | Rounding, refunds, or repeated approval affect balances incorrectly | Exact monetary values, transaction rules, and known-result tests     |
 | Concurrent edits create conflicting versions                        | Version-specific approvals and backend concurrency checks            |
 | Receipt images or group data become visible to others               | Private storage and backend authorisation checks                     |
-
-**Next:** review the technical direction with the supervisor, prepare wireframes, validate prototypes, and begin the manual expense workflow.
